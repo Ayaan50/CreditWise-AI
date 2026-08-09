@@ -1,2 +1,2 @@
 # CreditWise AI
-Backend setup starting
+An intelligent credit assessment
